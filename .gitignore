@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Packaging and build output
+build/
+dist/
+*.egg-info/
+*.egg
+
+# PyInstaller
+*.manifest
+
+# Environment and secrets
+.env
+.env.*
+*.key
+*.pem
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs and local runtime files
+*.log
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Windows Python artifacts
+*.pyd
